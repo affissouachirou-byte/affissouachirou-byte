@@ -33,6 +33,10 @@ Python · SQL · PySpark · Databricks · DuckDB · FastAPI · Pydantic · LLM A
 
 ## Interactive demonstrations
 
-Public web demonstrations are planned. The repositories currently provide project documentation and, where published, executable source code and reproduction instructions.
+**[Launch KYC Review Assistant — interactive web demo](https://fcc-kyc-review-assistant.streamlit.app/)**
+
+The KYC demo runs a predefined synthetic case using deterministic review functions, without live LLM calls. Public access and functionality were confirmed by the project owner. Local regression testing: 20/20 tests passed.
+
+Transaction Risk Pattern Flagger and Sanctions Compliance Assistant demonstrations remain planned.
 
 **Scope:** Portfolio prototypes for learning and demonstration, not production-approved banking systems or legal advice.
