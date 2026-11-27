@@ -1,16 +1,38 @@
-## Hi there 👋
+# Enterprise AI Engineering for Financial Crime Compliance
 
-<!--
-**affissouachirou-byte/affissouachirou-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Financial Crime Compliance | Sanctions & AML | Compliance Analytics | Applied AI Engineering**
 
-Here are some ideas to get you started:
+A portfolio of synthetic financial-crime compliance prototypes exploring how deterministic analytics, regulatory evidence and structured AI outputs can support human-led investigations and risk reviews.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Project portfolio
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| [AI Sanctions Compliance Assistant](https://github.com/affissouachirou-byte/ai-sanctions-compliance-assistant-portfolio) | Evidence-linked investigations, regulatory research, illustrative ownership analysis and analyst review | Completed demonstration prototype; public documentation only |
+| [AI Transaction Risk Pattern Flagger](https://github.com/affissouachirou-byte/ai-transaction-risk-pattern-flagger) | PySpark risk indicators, DuckDB evidence retrieval and structured AI investigation drafts | Evaluated portfolio prototype; source available |
+| [AI KYC Review Assistant](https://github.com/affissouachirou-byte/ai-kyc-review-assistant) | Deterministic KYC risk metrics, structured AI assessments and controlled fallback | Evaluated portfolio prototype; source available |
+
+## Engineering and validation evidence
+
+- **Sanctions:** 984/984 reported automated tests passed at the documented development baseline. Regulatory acceptance was 2 PASS, 6 PARTIAL and 1 NOT TESTED across nine synthetic scenarios; jurisdiction-specific legal outcomes remain unverified.
+- **Transaction risk:** 995,905 synthetic transactions and 200,000 linked screening alerts processed; 180,346 risk-indicator rows produced. Four investigation reports passed implemented structural checks; narrative limitations remain.
+- **KYC:** 19/19 reported regression tests passed. Ten synthetic evaluations completed for prompt v0.1; the application independently enforces the human-review requirement.
+
+These are project-reported results, not independent certifications or evidence of production effectiveness. See each repository for methodology and limitations.
+
+## Engineering capabilities
+
+Python · SQL · PySpark · Databricks · DuckDB · FastAPI · Pydantic · LLM APIs · Structured outputs · pytest · Evidence provenance · Regulatory research workflows
+
+## Responsible AI and control principles
+
+- Human-led assessment and decision-making; no automated sanctions clearance or final compliance disposition.
+- Separation of deterministic calculations, AI-generated drafts and verified evidence.
+- Explicit source provenance, uncertainty, validation boundaries and reproducibility limitations.
+- Synthetic demonstration scenarios only; no confidential customer or banking data.
+
+## Interactive demonstrations
+
+Public web demonstrations are planned. The repositories currently provide project documentation and, where published, executable source code and reproduction instructions.
+
+**Scope:** Portfolio prototypes for learning and demonstration, not production-approved banking systems or legal advice.
