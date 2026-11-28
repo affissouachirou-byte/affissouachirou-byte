@@ -37,6 +37,10 @@ Python · SQL · PySpark · Databricks · DuckDB · FastAPI · Pydantic · LLM A
 
 The KYC demo runs a predefined synthetic case using deterministic review functions, without live LLM calls. Public access and functionality were confirmed by the project owner. Local regression testing: 20/20 tests passed.
 
-Transaction Risk Pattern Flagger and Sanctions Compliance Assistant demonstrations remain planned.
+**[Launch Transaction Risk Pattern Flagger — interactive web demo](https://fcc-transaction-risk-pattern-flagger.streamlit.app/)**
+
+Three synthetic customer-month cases demonstrate DuckDB evidence retrieval, deterministic investigation drafts and structured report checks using illustrative signal fixtures. No live PySpark, Databricks or LLM execution. Local regression tests: 9/9 passed; all three local scenarios, public access, cloud investigation execution and fingerprint consistency confirmed by the project owner.
+
+The Sanctions Compliance Assistant demonstration remains planned.
 
 **Scope:** Portfolio prototypes for learning and demonstration, not production-approved banking systems or legal advice.
