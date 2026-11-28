@@ -41,6 +41,11 @@ The KYC demo runs a predefined synthetic case using deterministic review functio
 
 Three synthetic customer-month cases demonstrate DuckDB evidence retrieval, deterministic investigation drafts and structured report checks using illustrative signal fixtures. No live PySpark, Databricks or LLM execution. Local regression tests: 9/9 passed; all three local scenarios, public access, cloud investigation execution and fingerprint consistency confirmed by the project owner.
 
-The Sanctions Compliance Assistant demonstration remains planned.
+**[Launch AI Sanctions Compliance Assistant — interactive web demo](https://affissouachirou-byte.github.io/ai-sanctions-compliance-assistant-portfolio/)**
+
+Explore two synthetic investigations covering ownership analysis, screening candidate comparison, regulatory evidence traceability and responsible AI safeguards.
+
+The demonstration presents precomputed, locally verified investigation replays. Baseline regression tests: 984/984 passed. Deployment-specific tests: 22/22 passed. No live LLM inference or autonomous sanctions decisions.
+
 
 **Scope:** Portfolio prototypes for learning and demonstration, not production-approved banking systems or legal advice.
